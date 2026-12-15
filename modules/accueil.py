@@ -1,3 +1,5 @@
+from pathlib import Path
+
 from modules.common import modules_data
 import streamlit as st
 from utils.database import completed
@@ -5,8 +7,13 @@ from config import DEMO_NOTICE
 
 def render(username):
     data=modules_data(); done=completed(username); all_lessons=sum(len(x['cours']) for x in data); total_done=len(done)
-    st.title("👋 Bienvenue dans votre salle de cours")
-    st.markdown("## MON PROFESSEUR DE BOURSE\n### Comprendre, apprendre et investir à la BRVM")
+    logo_col, title_col = st.columns([1, 3], vertical_alignment="center")
+    with logo_col:
+        logo_path = Path(__file__).resolve().parent.parent / "Logo_BRVM.jpg"
+        st.image(str(logo_path), width=230)
+    with title_col:
+        st.title("Bienvenue dans votre salle de cours")
+        st.markdown("### MON PROFESSEUR DE BOURSE\nComprendre, apprendre et investir à la BRVM")
     st.write("Un parcours progressif, en français simple, pour comprendre les marchés financiers et apprendre à raisonner avec prudence.")
     st.info(DEMO_NOTICE)
     a,b,c=st.columns(3); a.metric("Progression",f"{total_done/max(1,all_lessons):.0%}"); b.metric("Cours terminés",f"{total_done}/{all_lessons}"); c.metric("Modules",len(data))
