@@ -9,8 +9,11 @@ def render(username):
     data=modules_data(); done=completed(username); all_lessons=sum(len(x['cours']) for x in data); total_done=len(done)
     logo_col, title_col = st.columns([1, 3], vertical_alignment="center")
     with logo_col:
-        logo_path = Path(__file__).resolve().parent.parent / "Logo_BRVM.jpg"
-        st.image(str(logo_path), width=230)
+        project_root = Path(__file__).resolve().parent.parent
+        logo_paths = (project_root / "static" / "Logo_BRVM.jpg", project_root / "Logo_BRVM.jpg")
+        logo_path = next((path for path in logo_paths if path.is_file()), None)
+        if logo_path:
+            st.image(str(logo_path), width=230)
     with title_col:
         st.title("Bienvenue dans votre salle de cours")
         st.markdown("### MON PROFESSEUR DE BOURSE\nComprendre, apprendre et investir à la BRVM")
