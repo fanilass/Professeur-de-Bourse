@@ -1,0 +1,7 @@
+[
+ {"question":"Une action représente…","options":["Une part du capital d'une entreprise","Un dépôt garanti","Un coupon fixe"],"answer":0,"explanation":"L'action représente une part du capital; sa valeur et son dividende ne sont pas garantis."},
+ {"question":"Le marché secondaire sert principalement à…","options":["Financer directement l'émetteur à chaque revente","Échanger des titres déjà émis entre investisseurs","Fixer les dividendes"],"answer":1,"explanation":"Sur le marché secondaire, les investisseurs s'échangent les titres déjà émis."},
+ {"question":"Un dividende de 400 FCFA sur un cours d'achat de 5 000 FCFA donne quel rendement brut ?","options":["4 %","8 %","12,5 %"],"answer":1,"explanation":"400 ÷ 5 000 × 100 = 8 % avant frais et fiscalité."},
+ {"question":"Les prix DEMO de cette application sont…","options":["Les derniers cours BRVM","Des cours fictifs de démonstration","Des recommandations"],"answer":1,"explanation":"Les valeurs DEMO sont exclusivement fictives."},
+ {"question":"Un ordre transmis à la bourse est-il nécessairement exécuté ?","options":["Oui, toujours","Non, il peut rester inexécuté ou partiel","Oui, si le marché monte"],"answer":1,"explanation":"L'exécution dépend des règles, du prix et de la contrepartie disponible."}
+]

@@ -1,0 +1,5 @@
+symbole,nom,secteur,prix_fcfa,variation_pct,dividende_fcfa
+DEMO1,Société Démo A,Industrie,5000,2.4,250
+DEMO2,Société Démo B,Banque,8200,-1.2,400
+DEMO3,Société Démo C,Agroalimentaire,3750,0.8,180
+DEMO4,Société Démo D,Télécommunications,10400,1.1,500
